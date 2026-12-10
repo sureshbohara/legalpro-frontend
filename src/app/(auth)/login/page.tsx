@@ -12,11 +12,17 @@ export default function LoginPage() {
   const { settings, fetchSettings } = useSettingStore();
 
   const [showPassword, setShowPassword] = useState(false);
-  const [formData, setFormData] = useState({
-    email: "",
-    password: "",
-    remember: false
-  });
+  // const [formData, setFormData] = useState({
+  //   email: "",
+  //   password: "",
+  //   remember: false
+  // });
+
+const [formData, setFormData] = useState({
+  email: "admin@example.com",
+  password: "password123",
+  remember: true
+});
   
 
   const [redirectUrl, setRedirectUrl] = useState("/");
